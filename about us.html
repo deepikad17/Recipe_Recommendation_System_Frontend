@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+        body{
+            background: url("ab.jpg") no-repeat center center/cover;
+            backdrop-filter: blur(5px);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            flex-direction: column;
+        }
+        header{
+            height: 120px;   /* increased navbar height */
+            width: 100%;
+            background: black;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+        .container{
+            width: 90%;
+            margin:0 auto;
+            display: flex;
+            align-items:center;
+            justify-content: space-between;
+        }
+        nav ul li{
+            list-style: none;
+            display: inline;
+            margin-right: 40px;   /* gap between links */
+            font-weight: 400;     /* lighter font */
+            font-size: 22px;      /* reduced font size */
+        }
+        .logo{
+            font-size: 36px;    /* increased logo size */
+            padding-top: 23px;
+        }
+        .about{
+            width: 95%;          /* bigger black box */
+            max-width: 1200px;   /* expanded maximum size */
+            padding: 50px 60px;  /* more padding inside */
+            background-color: rgba(0, 0, 0, 0.9);
+            border-radius: 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 140px;   /* extra margin since navbar is taller */
+        }
+        .about img{
+            width: 400px;   /* larger image */
+            border-radius: 10px;
+        }
+        .about-text{
+            width: 650px;   /* increased text area */
+            margin-left: 40px;
+            text-align: justify;
+            font-size: 18px; /* slightly bigger font */
+            line-height: 1.8;
+        }
+        h1{
+            color: #f4f6f7;
+            margin-bottom: 20px;
+            font-size: 32px; /* bigger heading */
+            text-transform: capitalize;
+            text-align: center;
+        }
+        h5{
+            color: #dcdcdc;
+            line-height: 1.8;
+            font-size: 18px;  /* slightly bigger text */
+            font-weight: normal;
+        }
+        .main{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .nav-list li a{
+            color: white;
+            text-decoration: none;
+        }
+        .nav-list li a:hover{
+            color: red;
+        }
+        /* Active navbar link (About) */
+        .nav-list li.active a{
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="container">
+        <h1 class="logo">Flavor Fusion</h1>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="home.html">Home</a></li>
+                <li><a href="recipe.html">Recipes</a></li>
+                <li class="active"><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="logout.html">Logout</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<section class="about">
+    <div class="main">
+        <img src="fuud.jpg" alt="About Us Image">
+        <div class="about-text">
+            <h1>About Us</h1>
+            <h5>
+                At <b>Flavor Fusion</b>, we believe every meal should be a delightful journey of taste. 
+                Our passion for food has inspired us to create a space where you can explore delicious 
+                recipes and cooking ideas.<br><br>
+
+                We focus on sharing recipes that suit different tastes, dietary needs, and cooking styles — 
+                making it easy for everyone to enjoy the joy of cooking.<br><br>
+
+                At <b>Flavor Fusion</b>, it’s not just about food — it’s about bringing people together through flavors.
+            </h5>
+        </div>
+    </div>
+</section>
+</body>
+</html>
