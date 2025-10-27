@@ -114,7 +114,7 @@
 
 </head>
 <body>
-<form  method="post" action="home.html">
+<form  id="loginForm">
 
 
     <div class="container">
@@ -132,6 +132,7 @@
             <span class="psw"> <a href="2.forget password.html">Forgot password?</a></span>
         </div>
         <button type="submit" class="btn">Login</button>
+        
 </form>
 <div class ="register-link">
     <p>Don't have an account?<a href="2.sign up.html">Register</a></p>
@@ -139,6 +140,12 @@
 </div>
 </div>
 </form>
+<script>
+  document.getElementById("loginForm").addEventListener("submit", function(event) {
+    event.preventDefault(); // stop POST
+    window.location.href = "home.html"; // open next page
+  });
+</script>
 
 </body>
 </html>
